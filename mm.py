@@ -105,10 +105,6 @@ MODINFO: dict[ModId, ModInfo] = {
     'immersive-aircraft': {
         'link': 'modrinth://@1.8.0+26.3'
     },
-    'upgrade-items': {
-        'link': 'modrinth://@1.3.0',
-        'tags': ['funny']
-    },
     'sodium': {
         'link': 'modrinth://@mc26.3-0.9.3-fabric',
         'tags': ['client-only', 'optimization']
