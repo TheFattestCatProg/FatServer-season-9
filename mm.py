@@ -57,7 +57,7 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'rvv-recipes-extension',
         'tag:optimization',
 
-        'rrv'
+        'rrv', 'appleskin', 'shulkerbox-tooltip'
     ],
     'client-full': [
         'from:client-minimal',
@@ -280,6 +280,14 @@ MODINFO: dict[ModId, ModInfo] = {
     'log-filter': {
         'link': 'modrinth://console-spam-fix-reborn@2.1.0',
         'tags': ['server-util']
+    },
+    'appleskin': {
+        'link': 'modrinth://@3.0.10+mc26.3',
+        'tags': ['qol', 'client-only']
+    },
+    'shulkerbox-tooltip': {
+        'link': 'modrinth://shulkerboxtooltip@5.4.3+26.3-fabric',
+        'tags': ['qol', 'client-only']
     }
 }
 
