@@ -57,7 +57,7 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'rvv-recipes-extension',
         'tag:optimization',
 
-        'rvv'
+        'rrv'
     ],
     'client-full': [
         'from:client-minimal',
