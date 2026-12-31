@@ -56,6 +56,8 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'from:core',
         'rvv-recipes-extension',
         'tag:optimization',
+
+        'rvv'
     ],
     'client-full': [
         'from:client-minimal',
@@ -270,6 +272,14 @@ MODINFO: dict[ModId, ModInfo] = {
     'emoji-type': {
         'link': 'modrinth://@3.2.0-26.2-fabric',
         'tags': ['funny', 'client-only']
+    },
+    'fast-backups': {
+        'link': 'modrinth://fastback@0.35.0+26.3.0',
+        'tags': ['server-util']
+    },
+    'log-filter': {
+        'link': 'modrinth://console-spam-fix-reborn@2.1.0',
+        'tags': ['server-util']
     }
 }
 

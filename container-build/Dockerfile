@@ -1,6 +1,9 @@
 # syntax=docker/dockerfile:1
 FROM sutrira/openjdk-jre:25
 
+# Git для бекапов
+RUN apk add --no-cache git git-lfs
+
 WORKDIR /minecraft
 
 # Создание пользователя и подготовка директорий
