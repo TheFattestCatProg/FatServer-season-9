@@ -1,0 +1,25 @@
+# Heap size
+-Xms2G
+-Xmx14G
+
+# Memory optimization
+-XX:+UseCompactObjectHeaders
+
+# Garbage Collector
+-XX:+UseG1GC
+-XX:+AlwaysPreTouch
+-XX:+DisableExplicitGC
+-XX:+PerfDisableSharedMem
+
+# G1GC tuning
+-XX:+UnlockExperimentalVMOptions
+-XX:G1HeapRegionSize=8M
+-XX:G1MaxNewSizePercent=40
+-XX:G1MixedGCCountTarget=4
+-XX:G1MixedGCLiveThresholdPercent=90
+-XX:G1NewSizePercent=30
+-XX:G1RSetUpdatingPauseTimePercent=5
+-XX:G1ReservePercent=20
+-XX:InitiatingHeapOccupancyPercent=15
+-XX:MaxTenuringThreshold=1
+-XX:SurvivorRatio=32

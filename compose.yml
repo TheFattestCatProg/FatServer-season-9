@@ -1,0 +1,19 @@
+services:
+  server:
+    build:
+      context: container-build
+      dockerfile: Dockerfile
+    image: mc-server:local
+    container_name: mc-server
+    restart: unless-stopped
+
+    stdin_open: true
+    tty: true
+
+    ports:
+      - "0.0.0.0:25565:25565/tcp"
+      - "0.0.0.0:25565:25565/udp"
+      - "192.168.0.2:25566:25575/tcp"
+
+    volumes:
+      - ./mc-data:/data
