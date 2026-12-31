@@ -38,26 +38,27 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'farmers-delight',
         'nethers-delight',
         'oceans-delight',
-        'upgrade-items',
         'stonecutter-damage',
         'universal-graves',
         'journey-map',
         '!peptics-atlas-map',
-        'upgrade-items',
+        'pizza-plus',
 
         '!geotectonic',
         'tectonic',
         '!terralith',
         'biomes-o-plenty',
         'tough-as-nails',
-        'serene-seasons'
+        'serene-seasons',
+
+        'rrv', 'jade'
     ],
     'client-minimal': [
         'from:core',
         'rvv-recipes-extension',
         'tag:optimization',
 
-        'rrv', 'appleskin', 'shulkerbox-tooltip', 'jade'
+        'appleskin', 'shulkerbox-tooltip',
     ],
     'client-full': [
         'from:client-minimal',
@@ -69,7 +70,6 @@ PROFILES: dict[str, list[ModId | Filter]] = {
     ],
     'server': [
         'from:core',
-        'jade',
 
         'tag:optimization',
         'tag:server-util',
@@ -146,7 +146,7 @@ MODINFO: dict[ModId, ModInfo] = {
         'tags': ['qol', 'client-only']
     },
     'rrv': {
-        'link': 'modrinth://@9.0.4+26.3-fabric',
+        'link': 'modrinth://@8.11.3+26.3-fabric',
         'tags': ['qol']
     },
     'rvv-recipes-extension': {
@@ -289,7 +289,52 @@ MODINFO: dict[ModId, ModInfo] = {
     'shulkerbox-tooltip': {
         'link': 'modrinth://shulkerboxtooltip@5.4.3+26.3-fabric',
         'tags': ['qol', 'client-only']
-    }
+    },
+    'punchy': {
+        'link': 'modrinth://punchy-fpa@3.2c',
+        'tags': ['beauty', 'client-only']
+    },
+    'better-tab': {
+        'link': 'modrinth://bettertab@2.3.0+26.3',
+        'deps': ['yacl'],
+        'tags': ['beauty', 'client-only']
+    },
+    'chat-heads': {
+        'link': 'modrinth://@1.3.8',
+        'deps': ['cloth-config'],
+        'tags': ['beauty', 'client-only']
+    },
+    'yacl': {
+        'link': 'modrinth://@3.9.12+26.3-fabric'
+    },
+    'cloth-config': {
+        'link': 'modrinth://@26.3.172+fabric'
+    },
+    'inventory-particles': {
+        'link': 'modrinth://@5.2.0+26.3+fabric',
+        'deps': ['mossylib'],
+        'tags': ['beauty', 'client-only']
+    },
+    'mossylib': {
+        'link': 'modrinth://@2.3.0+26.3+fabric'
+    },
+    'create': {
+        'link': 'modrinth://create-fly@26.3-6.0.9-3'
+    },
+    'let-me-despawn': {
+        'link': 'modrinth://lmd@1.26.11.1',
+        'deps': ['almanac', 'dungeon-config'],
+        'tags': ['optimization']
+    },
+    'almanac': {
+        'link': 'modrinth://@1.26.11.1',
+    },
+    'dungeon-config': {
+        'link': 'modrinth://dungeonconfig@1.26.11.1'
+    },
+    'pizza-plus': {
+        'link': 'modrinth://@2026.1'
+    },
 }
 
 class ProcessingError(RuntimeError):
