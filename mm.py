@@ -343,6 +343,10 @@ MODINFO: dict[ModId, ModInfo] = {
     'tt20': {
         'link': 'modrinth://@0.9.4',
         'tags': ['optimization', 'server-only']
+    },
+    'mine-tracer': {
+        'link': 'modrinth://@1.16.9',
+        'tags': ['server-util']
     }
 }
 
