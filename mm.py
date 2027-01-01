@@ -43,6 +43,7 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'journey-map',
         '!peptics-atlas-map',
         'pizza-plus',
+        'upgrade-items',
 
         '!geotectonic',
         'tectonic',
@@ -58,8 +59,10 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'rvv-recipes-extension',
         'tag:optimization',
         'tag:&!server-only',
+        '!rei',
 
         'appleskin', 'shulkerbox-tooltip',
+        'emoji-type',
     ],
     'client-full': [
         'from:client-minimal',
@@ -347,6 +350,9 @@ MODINFO: dict[ModId, ModInfo] = {
     'mine-tracer': {
         'link': 'modrinth://@1.16.9',
         'tags': ['server-util']
+    },
+    'upgrade-items': {
+        'link': 'modrinth://@1.3.0'
     }
 }
 
