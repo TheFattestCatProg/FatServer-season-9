@@ -57,6 +57,7 @@ PROFILES: dict[str, list[ModId | Filter]] = {
         'from:core',
         'rvv-recipes-extension',
         'tag:optimization',
+        'tag:&!server-only',
 
         'appleskin', 'shulkerbox-tooltip',
     ],
@@ -331,6 +332,18 @@ MODINFO: dict[ModId, ModInfo] = {
     'pizza-plus': {
         'link': 'modrinth://@2026.1'
     },
+    'scalable-lux': {
+        'link': 'modrinth://scalablelux@0.3.0-alpha.0.7+26.3',
+        'tags': ['optimization']
+    },
+    'async': {
+        'link': 'modrinth://@0.2.6-hotfix+alpha-26.3',
+        'tags': ['optimization', 'server-only']
+    },
+    'tt20': {
+        'link': 'modrinth://@0.9.4',
+        'tags': ['optimization', 'server-only']
+    }
 }
 
 class ProcessingError(RuntimeError):
